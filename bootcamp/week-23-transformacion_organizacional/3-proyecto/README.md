@@ -4,6 +4,12 @@
 
 ---
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Este proyecto integra los dos marcos vistos esta semana (Kotter y Laloux) en un análisis completo de tu organización asignada. El resultado es un **Journey Map de Transformación**: un mapa del estado actual, las resistencias, las intervenciones y las métricas que indicarán que el cambio está ocurriendo.

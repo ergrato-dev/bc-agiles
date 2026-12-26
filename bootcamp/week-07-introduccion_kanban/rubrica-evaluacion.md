@@ -8,6 +8,13 @@
 | **Desempeño 💪 40%** | No configura WIP limits ni detecta cuellos de botella | Configura tablero con WIP limits pero no detecta el cuello de botella correcto | Detecta cuello, propone límite ajustado y mide impacto esperado |
 | **Producto 📦 30%** | Tablero sin WIP limits ni columnas coherentes con el flujo | Tablero con columnas y WIP limits, pero no adaptado al dominio real | Tablero con columnas del flujo real del dominio, WIP justificado y política de columna explícita |
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Condición para evaluar:** la entrega incluye `USO-IA.md` completo, según la
+> [política de uso de IA](../../docs/uso-de-ia.md). Si falta, se devuelve sin nota y se puede corregir una vez. Ocultar
+> el uso de IA se trata como plagio. Declararlo no baja la nota.
+<!-- uso-ia:fin -->
+
 ## Puntaje Mínimo: 70 puntos por tipo de evidencia
 
 ---

@@ -8,6 +8,13 @@
 | **Desempeño 💪 40%** | No detecta antipatrones en el Daily ni en la Review | Detecta antipatrones pero soluciones incompletas | Detecta, nombra y propone corrección concreta para cada antipatrón |
 | **Producto 📦 30%** | Cadencia de eventos no coherente con el dominio | Cadencia definida, faltan detalles de facilitación | Cadencia completa con facilitador, duración, participantes y Sprint Goal |
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Condición para evaluar:** la entrega incluye `USO-IA.md` completo, según la
+> [política de uso de IA](../../docs/uso-de-ia.md). Si falta, se devuelve sin nota y se puede corregir una vez. Ocultar
+> el uso de IA se trata como plagio. Declararlo no baja la nota.
+<!-- uso-ia:fin -->
+
 ## Puntaje Mínimo: 70 puntos por tipo de evidencia
 
 ---
